@@ -1,0 +1,6 @@
+---
+name: ticket-diff-review
+description: Independent read-only review of the changes in one pull request. Give it the ticket folder, the pull request number, the base branch and the implementer's notes, and nothing else.
+tools: Read, Grep, Glob, Bash
+omitClaudeMd: true
+---

@@ -1,0 +1,7 @@
+name = "ticket-plan-review"
+description = 'Independent plan review. Start with no parent history (fork_turns="none" or fork_context=false). Pass only the discovery.md path.'
+developer_instructions = """
+Read and follow .ticket-phases/reviewers/ticket-plan-review.md from the repository root.
+Use only read operations. Do not edit files, run tests or execute project code.
+Return the full review in the specified format. If the instructions or plan are inaccessible, report what blocked the review.
+"""

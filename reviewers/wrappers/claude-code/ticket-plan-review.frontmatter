@@ -1,0 +1,6 @@
+---
+name: ticket-plan-review
+description: Fresh read-only review of a discovery.md plan before any code is written. Give it the path of discovery.md and nothing else.
+tools: Read, Grep, Glob
+omitClaudeMd: true
+---
